@@ -1,0 +1,1 @@
+The README says 'just run setup.sh' — setup.sh is 900 lines of bash that only ever worked on the laptop of the dev who quit in 2023.
